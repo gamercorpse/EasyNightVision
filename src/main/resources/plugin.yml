@@ -1,8 +1,16 @@
 name: EasyNightVision
-version: '${version}'
-
+version: 1.0.0
 main: com.gamercorpse.easynightvision.EasyNightVision
-api-version: '26.2'
-load: POSTWORLD
+api-version: '1.21'
+folia-supported: true
 
-authors: [ Gamercorpse ]
+commands:
+  nv:
+    description: Toggle night vision on or off.
+    usage: /nv
+    permission: easynightvision.use
+
+permissions:
+  easynightvision.use:
+    description: Allows the player to toggle night vision.
+    default: op

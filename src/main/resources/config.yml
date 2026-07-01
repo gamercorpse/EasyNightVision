@@ -1,0 +1,5 @@
+messages:
+  enabled: "&aNight vision enabled."
+  disabled: "&cNight vision disabled."
+  no-permission: "&cYou do not have permission to use this command."
+  player-only: "&cOnly players can use this command."
