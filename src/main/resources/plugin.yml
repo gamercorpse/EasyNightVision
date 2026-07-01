@@ -1,0 +1,8 @@
+name: EasyNightVision
+version: '${version}'
+
+main: com.gamercorpse.easynightvision.EasyNightVision
+api-version: '26.2'
+load: POSTWORLD
+
+authors: [ Gamercorpse ]
